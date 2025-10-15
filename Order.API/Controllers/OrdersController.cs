@@ -22,7 +22,7 @@ public class OrdersController : ControllerBase
     {
         var client = _httpClientFactory.CreateClient();
 
-        var response = await client.GetAsync("http://localhost:5202/api/products");
+        var response = await client.GetAsync("http://localhost:5002/api/products");
 
         if (!response.IsSuccessStatusCode)
         {
